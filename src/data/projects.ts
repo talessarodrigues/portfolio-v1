@@ -90,7 +90,7 @@ export interface Project {
 // desenhado e construído de ponta a ponta), em destaque de propósito.
 export const allProjects: Project[] = [
   { image: imgPixConfere, hoverImage: imgPixConfereAlerta, hoverVideo: '/videos/pix-confere-hover.mp4', hoverVideoBg: '#f3f4f9', title: 'Pix Confere', categoryKey: 'ux-ui-design', kinds: ['app'], segments: ['fintech', 'b2c'], detailSlug: 'pix-confere-ux' },
-  { image: imgSerasa, hoverImage: imgSerasaSite, hoverVideo: '/videos/serasa-abertura.mp4', hoverVideoBg: '#e6007e', title: 'Serasa · Conceito', categoryKey: 'ux-ui-design', kinds: ['website'], segments: ['fintech', 'b2c'], detailSlug: 'serasa-conceito-ui' },
+  { image: imgSerasa, hoverImage: imgSerasaSite, hoverVideo: '/videos/serasa-abertura.mp4', hoverVideoBg: '#e6007e', title: 'Serasa · Conceito', categoryKey: 'ux-ui-design', kinds: ['website'], segments: ['fintech', 'b2c'], externalUrl: 'https://serasa-conceito.vercel.app' },
   { image: imgRhdpeople, hoverImage: imgRhdpeopleLanding, title: 'RHDPeople', categoryKey: 'ux-ui-design', kinds: ['website'], segments: ['b2b', 'saas'], detailSlug: 'rhdpeople-ux' },
   { image: imgVertice, hoverImage: imgVerticeSimulador, hoverVideo: '/videos/vertice-deck.mp4', title: 'Vértice', categoryKey: 'ux-ui-design', kinds: ['app', 'dashboard'], segments: ['fintech', 'b2c'], detailSlug: 'vertice-ux' },
   { image: imgNexo, hoverImage: imgNexoSolicitacoes, title: 'Nexo', categoryKey: 'ux-ui-design', kinds: ['dashboard'], segments: ['fintech', 'b2b'], detailSlug: 'nexo-ux' },
