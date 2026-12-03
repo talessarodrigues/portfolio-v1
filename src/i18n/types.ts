@@ -267,6 +267,7 @@ export interface Dictionary {
   vertice: CaseStudyText
   rhdpeople: CaseStudyText
   pixConfere: CaseStudyText
+  serasa: CaseStudyText
   residentEvil: CaseStudyText
   redesignNatva: CaseStudyText
   drakorysArcane: CaseStudyText

@@ -211,6 +211,12 @@ export function CasePage({ slug }: { slug: string }) {
               <dt>{t.likes.curtidas}</dt>
               <dd><LikeButton projectKey={project.title} label={t.likes.curtir} /></dd>
             </div>
+            {entry.protoUrl && (
+              <a className={styles.proto} href={entry.protoUrl} target="_blank" rel="noopener noreferrer">
+                {text.protoBtn || t.site.verPrototipo}
+                <HugeiconsIcon icon={ArrowUpRight01FreeIcons} size={16} strokeWidth={1.8} />
+              </a>
+            )}
           </dl>
 
           {/* Motion curto que abre a página: toca sozinho, sem som e em loop, como um GIF. */}

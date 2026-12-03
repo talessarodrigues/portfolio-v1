@@ -12,6 +12,9 @@ import { gestaoEasyCarHeaderImages, gestaoEasyCarGallery, gestaoEasyCarBlockShap
 import { usfitHeaderImages, usfitGallery, usfitBlockShapes } from './usfitStructure'
 import { essencialPerfumariaHeaderImages, essencialPerfumariaGallery, essencialPerfumariaBlockShapes } from './essencialPerfumariaStructure'
 import { residentEvilHeaderImages, residentEvilGallery, residentEvilBlockShapes } from './residentEvilStructure'
+import {
+  serasaHeaderImages, serasaGallery, serasaBlockShapes, serasaModules, serasaModuleHeights, serasaCoverVideo, serasaVideos,
+} from './serasaStructure'
 import { redesignNatvaHeaderImages, redesignNatvaGallery, redesignNatvaBlockShapes } from './redesignNatvaStructure'
 import { drakorysArcaneHeaderImages, drakorysArcaneGallery, drakorysArcaneBlockShapes } from './drakorysArcaneStructure'
 import { asteraDataBankHeaderImages, asteraDataBankGallery, asteraDataBankBlockShapes } from './asteraDataBankStructure'
@@ -136,6 +139,17 @@ export const detailRegistry = {
     moduleHeights: verticeModuleHeights,
     coverVideo: verticeCoverVideo,
     videos: verticeVideos,
+  },
+  'serasa-conceito-ui': {
+    headerImages: serasaHeaderImages,
+    gallery: serasaGallery,
+    blockShapes: serasaBlockShapes,
+    dictKey: 'serasa' as const,
+    protoUrl: 'https://serasa-conceito.vercel.app',
+    modules: serasaModules,
+    moduleHeights: serasaModuleHeights,
+    coverVideo: serasaCoverVideo,
+    videos: serasaVideos,
   },
   'pix-confere-ux': {
     headerImages: pixConfereHeaderImages,

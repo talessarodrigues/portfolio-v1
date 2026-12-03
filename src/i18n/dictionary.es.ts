@@ -368,6 +368,10 @@ export const es: Dictionary = {
       description: 'Sistema de control de caja de una tienda, en aplicación de escritorio: ventas, fichas a plazo, caja por turno, supervisión y respaldo automático.',
       tags: ['UX/UI Design', 'desktop'],
     },
+    'Serasa · Conceito': {
+      description: 'Landing page conceptual de una tarjeta de crédito Serasa, con motion, ritmo editorial y atención humana en primer plano. UX/UI, dirección de arte y front-end. Proyecto no oficial.',
+      tags: ['UX/UI Design', 'fintech'],
+    },
     'Pix Confere': {
       description: 'Caso conceptual de UX para fintech: cómo un banco puede interrumpir la estafa del falso pariente en el momento del Pix, usando WhatsApp como prueba. Investigación, service design, interfaz, diseño conversacional y motion.',
       tags: ['UX/UI Design', 'fintech'],
@@ -820,6 +824,21 @@ export const es: Dictionary = {
     metaAnoValue: '2026',
     backBtn: 'Volver',
     overviewLabel: 'Overview:',
+    blocks: [],
+  },
+
+  serasa: {
+    headerTitle: '',
+    headerTagline: '',
+    metaCliente: 'Tipo',
+    metaServico: 'Entregas',
+    metaAno: 'Año',
+    metaClienteValue: 'Caso conceptual (no oficial)',
+    metaServicoValue: 'UX/UI, dirección de arte, motion y front-end',
+    metaAnoValue: '2026',
+    backBtn: 'Volver',
+    overviewLabel: 'Overview:',
+    protoBtn: 'Ver el sitio',
     blocks: [],
   },
 
